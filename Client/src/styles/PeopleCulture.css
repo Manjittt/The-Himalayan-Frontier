@@ -1,0 +1,796 @@
+/* =========================================
+   THE HIMALAYAN FRONTIER
+   PEOPLE & CULTURE PAGE
+========================================= */
+
+.people-culture-page {
+    width: 100%;
+    background: #f5f3ee;
+    color: #102238;
+    overflow: hidden;
+    font-family: "DM Sans", sans-serif;
+}
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.people-culture-hero {
+    position: relative;
+    width: 100%;
+    min-height: 340px;
+    display: flex;
+    align-items: center;
+
+    background-image:
+        linear-gradient(90deg,
+            rgba(5, 19, 30, 0.88) 0%,
+            rgba(5, 19, 30, 0.65) 35%,
+            rgba(5, 19, 30, 0.18) 80%),
+        url("/images/people-culture/people-Hero.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.people-culture-hero-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 55px 5%;
+    color: #ffffff;
+    box-sizing: border-box;
+}
+
+.people-culture-hero h1 {
+    margin: 0 0 15px;
+    color: #ffffff;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(48px, 6vw, 76px);
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.people-culture-hero p {
+    margin: 0;
+    color: #e4c98c;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(17px, 1.8vw, 23px);
+    font-style: italic;
+    line-height: 1.6;
+}
+
+.people-culture-hero-decoration {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 220px;
+    margin-top: 22px;
+    color: #c6a15b;
+}
+
+.people-culture-hero-decoration span {
+    flex: 1;
+    height: 2px;
+    background: #c6a15b;
+}
+
+.people-culture-hero-decoration i {
+    font-size: 22px;
+}
+
+/* =========================================
+   MAIN CONTENT
+========================================= */
+
+.people-culture-content {
+    width: 100%;
+    max-width: 1800px;
+    margin: 0 auto;
+    padding: 35px 4% 75px;
+    box-sizing: border-box;
+}
+
+/* =========================================
+   TOPIC CARDS GRID
+========================================= */
+
+.people-culture-topics {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    box-sizing: border-box;
+}
+
+/* =========================================
+   CULTURE CARDS
+========================================= */
+
+.people-culture-card {
+    position: relative;
+    width: 100%;
+    height: 230px;
+    min-width: 0;
+    display: block;
+    overflow: hidden;
+    isolation: isolate;
+
+    background: #102238;
+    border: 1px solid rgba(198, 161, 91, 0.8);
+    border-radius: 5px;
+
+    text-decoration: none;
+    box-shadow: 0 5px 18px rgba(16, 34, 56, 0.10);
+
+    transition:
+        border-color 0.35s ease,
+        box-shadow 0.35s ease,
+        transform 0.35s ease;
+}
+
+.people-culture-card>img {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+
+    transition: transform 0.7s ease;
+}
+
+.people-culture-card:hover {
+    border-color: #a98249;
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(16, 34, 56, 0.19);
+}
+
+.people-culture-card:hover>img {
+    transform: scale(1.08);
+}
+
+/* =========================================
+   CARD OVERLAY
+========================================= */
+
+.people-culture-card-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    background: linear-gradient(to top,
+            rgba(8, 30, 45, 0.96) 0%,
+            rgba(8, 30, 45, 0.72) 45%,
+            rgba(8, 30, 45, 0.12) 100%);
+}
+
+/* =========================================
+   CARD CONTENT
+========================================= */
+
+.people-culture-card-content {
+    position: absolute;
+    z-index: 2;
+    inset: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+
+    padding: 18px;
+    color: #ffffff;
+    box-sizing: border-box;
+}
+
+.people-culture-card-icon {
+    width: 55px;
+    height: 55px;
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 2px solid #c6a15b;
+    border-radius: 50%;
+
+    background: rgba(8, 30, 45, 0.85);
+    color: #e4c98c;
+
+    transition: all 0.3s ease;
+}
+
+.people-culture-card-icon i {
+    font-size: 25px;
+}
+
+.people-culture-card:hover .people-culture-card-icon {
+    background: #c6a15b;
+    color: #102238;
+    transform: rotate(-5deg);
+}
+
+.people-culture-card-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.people-culture-card-text h3 {
+    margin: 0 0 8px;
+    color: #ffffff;
+
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(16px, 1.3vw, 20px);
+    font-weight: 600;
+    line-height: 1.35;
+
+    transition: color 0.3s ease;
+}
+
+.people-culture-card-text p {
+    margin: 0;
+    color: #d8dfe4;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.people-culture-card:hover .people-culture-card-text h3 {
+    color: #e4c98c;
+}
+
+/* =========================================
+   EXPLORE BUTTON
+========================================= */
+
+.people-culture-explore {
+    min-width: 82px;
+    height: 35px;
+    flex-shrink: 0;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+
+    padding: 0 11px;
+    border-radius: 25px;
+
+    background: #e4c98c;
+    color: #102238;
+
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+
+    transition: all 0.3s ease;
+}
+
+.people-culture-explore i {
+    font-size: 13px;
+}
+
+.people-culture-card:hover .people-culture-explore {
+    background: #ffffff;
+    transform: translateX(3px);
+}
+
+/* =========================================
+   QUICK FACTS
+========================================= */
+
+.people-culture-quick-facts {
+    width: 100%;
+    margin-top: 25px;
+    overflow: hidden;
+
+    border: 1px solid rgba(198, 161, 91, 0.8);
+    border-radius: 5px;
+
+    background: #ffffff;
+    box-shadow: 0 5px 18px rgba(16, 34, 56, 0.10);
+}
+
+.people-culture-quick-facts h3 {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    margin: 0;
+    padding: 15px 20px;
+
+    background: #102238;
+    color: #ffffff;
+
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 19px;
+}
+
+.people-culture-quick-facts h3 i {
+    color: #c6a15b;
+}
+
+.people-culture-facts-list {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    padding: 12px 18px;
+}
+
+.people-culture-fact {
+    min-height: 70px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 12px 16px;
+    border-right: 1px solid #e7e4dc;
+}
+
+.people-culture-fact:last-child {
+    border-right: none;
+}
+
+.people-culture-fact>i {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+    background: #f5f0e6;
+
+    color: #a98249;
+    font-size: 19px;
+}
+
+.people-culture-fact div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.people-culture-fact strong {
+    color: #102238;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.people-culture-fact span {
+    color: #687582;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+/* =========================================
+   LOWER CONTENT
+========================================= */
+
+.people-culture-lower-grid {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1.35fr 0.75fr;
+    gap: 22px;
+
+    margin-top: 30px;
+    align-items: stretch;
+}
+
+/* =========================================
+   PANEL HEADINGS
+========================================= */
+
+.people-culture-panel-heading {
+    min-height: 48px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 12px 16px;
+    background: #102238;
+    color: #ffffff;
+}
+
+.people-culture-panel-heading i {
+    color: #c6a15b;
+    font-size: 19px;
+}
+
+.people-culture-panel-heading h3 {
+    margin: 0;
+    color: #ffffff;
+
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/* =========================================
+   ABOUT PANEL
+========================================= */
+
+.people-culture-about {
+    overflow: hidden;
+
+    border: 1px solid rgba(198, 161, 91, 0.8);
+    border-radius: 5px;
+
+    background: #ffffff;
+    box-shadow: 0 5px 18px rgba(16, 34, 56, 0.10);
+}
+
+.people-culture-about-content {
+    position: relative;
+    padding: 20px;
+}
+
+.people-culture-about-content p {
+    margin: 0 0 15px;
+    color: #687582;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.people-culture-about-content ul {
+    margin: 0 0 16px;
+    padding: 0;
+    list-style: none;
+}
+
+.people-culture-about-content li {
+    margin-bottom: 9px;
+    color: #102238;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.people-culture-about-content li::before {
+    content: "—";
+    margin-right: 8px;
+    color: #a98249;
+}
+
+.people-culture-about-content img {
+    display: block;
+    width: 100%;
+    height: 150px;
+    margin-bottom: 15px;
+
+    object-fit: cover;
+    object-position: center;
+
+    border: 1px solid rgba(198, 161, 91, 0.5);
+    border-radius: 3px;
+}
+
+.people-culture-know-more {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+
+    padding: 10px 16px;
+    border-radius: 25px;
+
+    background: #c6a15b;
+    color: #102238;
+
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+
+    transition: all 0.3s ease;
+}
+
+.people-culture-know-more:hover {
+    background: #102238;
+    color: #ffffff;
+}
+
+/* =========================================
+   CULTURAL HIGHLIGHTS
+========================================= */
+
+.people-culture-highlights {
+    overflow: hidden;
+
+    border: 1px solid rgba(198, 161, 91, 0.8);
+    border-radius: 5px;
+
+    background: #ffffff;
+    box-shadow: 0 5px 18px rgba(16, 34, 56, 0.10);
+}
+
+.people-culture-highlight-gallery {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 8px;
+    padding: 18px;
+}
+
+.people-culture-highlight-image {
+    height: 120px;
+    overflow: hidden;
+
+    border: 1px solid rgba(198, 161, 91, 0.5);
+    border-radius: 4px;
+
+    background: #e9e5dc;
+}
+
+.people-culture-highlight-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+
+    transition: transform 0.4s ease;
+}
+
+.people-culture-highlight-image:hover img {
+    transform: scale(1.08);
+}
+
+/* =========================================
+   QUOTE PANEL
+========================================= */
+
+.people-culture-quote {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    overflow: hidden;
+    isolation: isolate;
+
+    padding: 22px;
+
+    background:
+        linear-gradient(rgba(245, 243, 238, 0.82),
+            rgba(245, 243, 238, 0.88)),
+        url("/images/people-culture/quote-bg.jpg") center / cover no-repeat;
+
+    border: 1px solid rgba(198, 161, 91, 0.6);
+    border-radius: 5px;
+
+    box-shadow: 0 5px 18px rgba(16, 34, 56, 0.08);
+}
+
+.people-culture-quote>i {
+    display: block;
+    margin-bottom: 10px;
+
+    color: #a98249;
+    font-size: 32px;
+}
+
+.people-culture-quote p {
+    margin: 0 0 15px;
+
+    color: #102238;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 17px;
+    font-style: italic;
+    line-height: 1.7;
+}
+
+.people-culture-quote span {
+    display: block;
+    width: 45px;
+    height: 2px;
+    background: #c6a15b;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .people-culture-hero {
+        min-height: 290px;
+    }
+
+    .people-culture-content {
+        padding: 30px 3% 55px;
+    }
+
+    .people-culture-topics {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .people-culture-card {
+        height: 210px;
+    }
+
+    .people-culture-card-text h3 {
+        font-size: 17px;
+    }
+
+    .people-culture-facts-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .people-culture-fact:nth-child(2) {
+        border-right: none;
+    }
+
+    .people-culture-fact:nth-child(-n+2) {
+        border-bottom: 1px solid #e7e4dc;
+    }
+
+    .people-culture-lower-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .people-culture-quote {
+        grid-column: 1 / -1;
+    }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 650px) {
+
+    .people-culture-hero {
+        min-height: 250px;
+        background-position: center;
+    }
+
+    .people-culture-hero-content {
+        padding: 35px 7%;
+    }
+
+    .people-culture-hero h1 {
+        font-size: 43px;
+    }
+
+    .people-culture-hero p {
+        font-size: 16px;
+    }
+
+    .people-culture-content {
+        padding: 25px 16px 45px;
+    }
+
+    .people-culture-topics {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .people-culture-card {
+        height: 210px;
+    }
+
+    .people-culture-card-content {
+        padding: 15px;
+        gap: 10px;
+    }
+
+    .people-culture-card-icon {
+        width: 48px;
+        height: 48px;
+    }
+
+    .people-culture-card-icon i {
+        font-size: 22px;
+    }
+
+    .people-culture-card-text h3 {
+        font-size: 17px;
+    }
+
+    .people-culture-card-text p {
+        font-size: 11px;
+    }
+
+    .people-culture-explore {
+        min-width: 70px;
+        height: 32px;
+        font-size: 10px;
+    }
+
+    .people-culture-facts-list {
+        grid-template-columns: 1fr;
+    }
+
+    .people-culture-fact,
+    .people-culture-fact:nth-child(2) {
+        border-right: none;
+        border-bottom: 1px solid #e7e4dc;
+    }
+
+    .people-culture-fact:last-child {
+        border-bottom: none;
+    }
+
+    .people-culture-lower-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+        margin-top: 22px;
+    }
+
+    .people-culture-quote {
+        grid-column: 1;
+    }
+
+    .people-culture-highlight-image {
+        height: 85px;
+    }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+    .people-culture-hero h1 {
+        font-size: 36px;
+    }
+
+    .people-culture-card {
+        height: 175px;
+    }
+
+    .people-culture-card-icon {
+        width: 42px;
+        height: 42px;
+    }
+
+    .people-culture-card-icon i {
+        font-size: 19px;
+    }
+
+    .people-culture-card-text h3 {
+        font-size: 14px;
+    }
+
+    .people-culture-card-text p {
+        font-size: 10px;
+    }
+
+    .people-culture-explore {
+        min-width: 60px;
+        padding: 0 8px;
+        font-size: 9px;
+    }
+
+    .people-culture-highlight-gallery {
+        gap: 4px;
+        padding: 9px;
+    }
+
+    .people-culture-highlight-image {
+        height: 65px;
+    }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .people-culture-card,
+    .people-culture-card img,
+    .people-culture-card-icon,
+    .people-culture-explore,
+    .people-culture-highlight-image img,
+    .people-culture-know-more {
+        transition: none;
+    }
+}

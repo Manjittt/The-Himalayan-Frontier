@@ -1,0 +1,537 @@
+/* =========================================
+   THE HIMALAYAN FRONTIER
+   CURRENT AFFAIRS PAGE
+========================================= */
+
+.current-affairs-page {
+    width: 100%;
+    background: #f5f3ee;
+    color: #102238;
+    overflow: hidden;
+    font-family: "DM Sans", sans-serif;
+}
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.current-affairs-hero {
+    position: relative;
+    width: 100%;
+    min-height: 340px;
+
+    display: flex;
+    align-items: center;
+
+    background-image:
+        linear-gradient(90deg,
+            rgba(5, 19, 30, 0.82) 0%,
+            rgba(5, 19, 30, 0.52) 35%,
+            rgba(5, 19, 30, 0.08) 80%),
+        url("https://cdn.pixabay.com/photo/2021/05/28/11/23/flag-6290584_1280.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.current-affairs-hero-content {
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 55px 5%;
+
+    color: #ffffff;
+    box-sizing: border-box;
+}
+
+.current-affairs-eyebrow {
+    display: block;
+    margin-bottom: 10px;
+
+    color: #e4c98c;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.current-affairs-hero h1 {
+    margin: 0 0 15px;
+
+    color: #ffffff;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(48px, 6vw, 76px);
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.current-affairs-hero p {
+    margin: 0;
+
+    color: #e4c98c;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(17px, 1.8vw, 23px);
+    font-style: italic;
+    line-height: 1.6;
+}
+
+.current-affairs-decoration {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    width: 220px;
+    margin-top: 22px;
+
+    color: #c6a15b;
+}
+
+.current-affairs-decoration span {
+    flex: 1;
+    height: 2px;
+    background: #c6a15b;
+}
+
+.current-affairs-decoration i {
+    font-size: 22px;
+}
+
+/* =========================================
+   BREADCRUMB
+========================================= */
+
+.current-affairs-breadcrumb {
+    min-height: 38px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 7px 4%;
+
+    background: #102238;
+    color: #ffffff;
+    font-size: 12px;
+}
+
+.current-affairs-breadcrumb a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    color: #ffffff;
+    text-decoration: none;
+
+    transition: color 0.3s ease;
+}
+
+.current-affairs-breadcrumb a i {
+    color: #c6a15b;
+}
+
+.current-affairs-breadcrumb a:hover {
+    color: #e4c98c;
+}
+
+.current-affairs-breadcrumb>i {
+    color: #c6a15b;
+    font-size: 11px;
+}
+
+.current-affairs-breadcrumb span {
+    color: #e4c98c;
+}
+
+/* =========================================
+   MAIN CONTENT
+========================================= */
+
+.current-affairs-content {
+    width: 100%;
+    max-width: 1800px;
+    margin: 0 auto;
+
+    padding: 30px 3% 45px;
+    box-sizing: border-box;
+}
+
+/* =========================================
+   CARDS GRID
+========================================= */
+
+.current-affairs-grid {
+    width: 100%;
+
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 18px;
+    align-items: stretch;
+}
+
+/* =========================================
+   CURRENT AFFAIRS CARD
+========================================= */
+
+.current-affairs-card {
+    position: relative;
+
+    width: 100%;
+    height: 205px;
+    min-width: 0;
+
+    display: block;
+    overflow: hidden;
+    isolation: isolate;
+
+    background: #102238;
+
+    border: 1px solid rgba(198, 161, 91, 0.8);
+    border-radius: 6px;
+
+    text-decoration: none;
+
+    box-shadow: 0 5px 18px rgba(16, 34, 56, 0.12);
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease,
+        border-color 0.35s ease;
+}
+
+.current-affairs-card>img {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+
+    width: 100%;
+    height: 100%;
+
+    display: block;
+    object-fit: cover;
+
+    transition: transform 0.7s ease;
+}
+
+.current-affairs-card:hover {
+    transform: translateY(-5px);
+
+    border-color: #a98249;
+
+    box-shadow: 0 15px 35px rgba(16, 34, 56, 0.20);
+}
+
+.current-affairs-card:hover>img {
+    transform: scale(1.08);
+}
+
+/* =========================================
+   CARD OVERLAY
+========================================= */
+
+.current-affairs-card-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    background: linear-gradient(to top,
+            rgba(8, 30, 45, 0.97) 0%,
+            rgba(8, 30, 45, 0.76) 42%,
+            rgba(8, 30, 45, 0.08) 100%);
+}
+
+/* =========================================
+   CARD NUMBER
+========================================= */
+
+.current-affairs-card-number {
+    position: absolute;
+    top: 13px;
+    right: 15px;
+
+    color: #e4c98c;
+
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+/* =========================================
+   CARD CONTENT
+========================================= */
+
+.current-affairs-card-content {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+
+    padding: 16px;
+
+    color: #ffffff;
+    box-sizing: border-box;
+}
+
+/* =========================================
+   CARD ICON
+========================================= */
+
+.current-affairs-card-icon {
+    width: 55px;
+    height: 55px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 2px solid #c6a15b;
+    border-radius: 50%;
+
+    background: rgba(8, 30, 45, 0.82);
+    color: #e4c98c;
+
+    transition: all 0.3s ease;
+}
+
+.current-affairs-card-icon i {
+    font-size: 25px;
+}
+
+.current-affairs-card:hover .current-affairs-card-icon {
+    background: #c6a15b;
+    color: #102238;
+    transform: rotate(-5deg);
+}
+
+/* =========================================
+   CARD TITLE
+========================================= */
+
+.current-affairs-card-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.current-affairs-card-text h3 {
+    margin: 0;
+
+    color: #ffffff;
+
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(16px, 1.35vw, 20px);
+    font-weight: 600;
+    line-height: 1.4;
+
+    transition: color 0.3s ease;
+}
+
+.current-affairs-card:hover .current-affairs-card-text h3 {
+    color: #e4c98c;
+}
+
+/* =========================================
+   CARD ARROW
+========================================= */
+
+.current-affairs-card-arrow {
+    width: 35px;
+    height: 35px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #e4c98c;
+    font-size: 25px;
+
+    transition: all 0.3s ease;
+}
+
+.current-affairs-card:hover .current-affairs-card-arrow {
+    color: #ffffff;
+    transform: translateX(5px);
+}
+
+/* =========================================
+   BOTTOM NOTE
+========================================= */
+
+.current-affairs-bottom-note {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+
+    margin-top: 25px;
+    padding: 15px 0;
+
+    border-top: 1px solid rgba(198, 161, 91, 0.55);
+
+    color: #687582;
+
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .current-affairs-hero {
+        min-height: 290px;
+    }
+
+    .current-affairs-content {
+        padding: 28px 3% 40px;
+    }
+
+    .current-affairs-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .current-affairs-card {
+        height: 210px;
+    }
+
+    .current-affairs-card-text h3 {
+        font-size: 17px;
+    }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 650px) {
+
+    .current-affairs-hero {
+        min-height: 250px;
+        background-position: center;
+    }
+
+    .current-affairs-hero-content {
+        padding: 35px 7%;
+    }
+
+    .current-affairs-hero h1 {
+        font-size: 43px;
+    }
+
+    .current-affairs-hero p {
+        font-size: 16px;
+    }
+
+    .current-affairs-eyebrow {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    .current-affairs-content {
+        padding: 22px 16px 35px;
+    }
+
+    .current-affairs-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .current-affairs-card {
+        height: 195px;
+    }
+
+    .current-affairs-card-content {
+        padding: 15px;
+        gap: 10px;
+    }
+
+    .current-affairs-card-icon {
+        width: 48px;
+        height: 48px;
+    }
+
+    .current-affairs-card-icon i {
+        font-size: 22px;
+    }
+
+    .current-affairs-card-text h3 {
+        font-size: 17px;
+    }
+
+    .current-affairs-card-arrow {
+        width: 28px;
+        font-size: 22px;
+    }
+
+    .current-affairs-bottom-note {
+        flex-direction: column;
+        align-items: flex-start;
+        font-size: 9px;
+        line-height: 1.7;
+    }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+    .current-affairs-hero h1 {
+        font-size: 36px;
+    }
+
+    .current-affairs-card {
+        height: 180px;
+    }
+
+    .current-affairs-card-content {
+        padding: 12px;
+        gap: 8px;
+    }
+
+    .current-affairs-card-icon {
+        width: 42px;
+        height: 42px;
+    }
+
+    .current-affairs-card-icon i {
+        font-size: 19px;
+    }
+
+    .current-affairs-card-text h3 {
+        font-size: 14px;
+    }
+
+    .current-affairs-card-arrow {
+        font-size: 19px;
+    }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .current-affairs-card,
+    .current-affairs-card>img,
+    .current-affairs-card-icon,
+    .current-affairs-card-arrow {
+        transition: none;
+    }
+}

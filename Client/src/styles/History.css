@@ -1,0 +1,737 @@
+/* =====================================
+   HISTORY PAGE
+   PREMIUM EDITORIAL DIGITAL ARCHIVE
+===================================== */
+
+.history-page {
+    width: 100%;
+    background: #f5f3ee;
+    color: #102238;
+    overflow: hidden;
+    font-family: "DM Sans", sans-serif;
+    box-sizing: border-box;
+}
+
+.history-page *,
+.history-page *::before,
+.history-page *::after {
+    box-sizing: border-box;
+}
+
+/* =====================================
+   HERO SECTION
+===================================== */
+
+.history-hero {
+    position: relative;
+    width: 100%;
+    min-height: 340px;
+
+    display: flex;
+    align-items: center;
+
+    background-image: url("/images/history/history-hero.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    overflow: hidden;
+}
+
+.history-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+
+    background: linear-gradient(90deg,
+            rgba(5, 19, 30, 0.90) 0%,
+            rgba(5, 19, 30, 0.68) 48%,
+            rgba(5, 19, 30, 0.20) 100%);
+}
+
+.history-hero-content {
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+    max-width: 1600px;
+
+    margin: 0 auto;
+    padding: 55px clamp(25px, 6%, 90px);
+
+    color: #ffffff;
+}
+
+.history-ornament {
+    display: block;
+
+    color: #d2ad69;
+
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3.5px;
+
+    margin-bottom: 17px;
+}
+
+.history-hero-content h1 {
+    font-family: "Playfair Display", Georgia, serif;
+
+    font-size: clamp(52px, 7vw, 84px);
+    font-weight: 700;
+    line-height: 1;
+
+    color: #ffffff;
+    letter-spacing: 2px;
+
+    margin: 0 0 18px;
+
+    text-shadow: 0 4px 15px rgba(0, 0, 0, 0.35);
+}
+
+.history-hero-content p {
+    font-family: "Playfair Display", Georgia, serif;
+
+    font-size: clamp(18px, 2vw, 24px);
+    font-style: italic;
+    line-height: 1.55;
+
+    color: #e4c98c;
+    margin: 0;
+}
+
+.history-hero-meta {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    margin-top: 27px;
+
+    color: #d8dfe4;
+
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.history-meta-divider {
+    width: 25px;
+    height: 1px;
+    background: #c6a15b;
+}
+
+.history-hero-caption {
+    position: absolute;
+    z-index: 2;
+
+    right: 5%;
+    bottom: 22px;
+
+    color: rgba(255, 255, 255, 0.75);
+
+    font-size: 8px;
+    font-weight: 600;
+    letter-spacing: 1.6px;
+}
+
+/* =====================================
+   INTRODUCTION SECTION
+===================================== */
+
+.history-intro {
+    width: 100%;
+    padding: 60px clamp(22px, 5%, 75px) 35px;
+    background: #f5f3ee;
+}
+
+.history-intro-inner {
+    width: 100%;
+    max-width: 1500px;
+
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+
+    gap: clamp(30px, 5vw, 75px);
+}
+
+.history-section-label {
+    display: inline-block;
+
+    color: #a98249;
+
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+
+    margin-bottom: 13px;
+}
+
+.history-intro-heading h2 {
+    font-family: "Playfair Display", Georgia, serif;
+
+    color: #102238;
+
+    font-size: clamp(28px, 3vw, 40px);
+    font-weight: 600;
+    line-height: 1.25;
+
+    margin: 0;
+}
+
+.history-intro-heading h2 span {
+    display: block;
+    color: #a98249;
+    font-style: italic;
+}
+
+.history-intro-description {
+    border-left: 2px solid #c6a15b;
+    padding-left: 25px;
+}
+
+.history-intro-description p {
+    color: #687582;
+
+    font-size: 13px;
+    line-height: 1.9;
+
+    margin: 0 0 18px;
+}
+
+.history-intro-note {
+    color: #a98249;
+
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.history-intro-note span {
+    padding: 0 5px;
+}
+
+/* =====================================
+   HISTORY TOPIC SECTION
+===================================== */
+
+.history-topics-section {
+    width: 100%;
+
+    padding: 25px clamp(20px, 3.5vw, 60px) 65px;
+
+    background: #f5f3ee;
+}
+
+.history-topics-grid {
+    width: 100%;
+    max-width: none;
+
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 20px;
+}
+
+/* =====================================
+   TOPIC CARDS
+===================================== */
+
+.history-topic-card {
+    position: relative;
+
+    width: 100%;
+    height: 250px;
+
+    display: block;
+    overflow: hidden;
+
+    background: #102238;
+
+    border: 1px solid rgba(198, 161, 91, 0.75);
+    border-radius: 5px;
+
+    text-decoration: none;
+    isolation: isolate;
+
+    box-shadow: 0 6px 20px rgba(16, 34, 56, 0.10);
+
+    transition:
+        border-color 0.35s ease,
+        box-shadow 0.35s ease,
+        transform 0.35s ease;
+}
+
+.history-topic-card img {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    display: block;
+
+    transition: transform 0.7s ease;
+}
+
+.history-topic-card:hover {
+    border-color: #c6a15b;
+
+    transform: translateY(-5px);
+
+    box-shadow: 0 15px 35px rgba(16, 34, 56, 0.20);
+}
+
+.history-topic-card:hover img {
+    transform: scale(1.07);
+}
+
+/* =====================================
+   CARD OVERLAY
+===================================== */
+
+.history-topic-overlay {
+    position: absolute;
+    inset: 0;
+
+    z-index: 1;
+
+    background: linear-gradient(to top,
+            rgba(8, 30, 45, 0.97) 0%,
+            rgba(8, 30, 45, 0.70) 38%,
+            rgba(8, 30, 45, 0.10) 100%);
+
+    transition: background 0.35s ease;
+}
+
+.history-topic-card:hover .history-topic-overlay {
+    background: linear-gradient(to top,
+            rgba(8, 30, 45, 0.98) 0%,
+            rgba(8, 30, 45, 0.62) 45%,
+            rgba(8, 30, 45, 0.15) 100%);
+}
+
+/* =====================================
+   CARD TOP INFORMATION
+===================================== */
+
+.history-topic-top {
+    position: absolute;
+    z-index: 2;
+
+    top: 16px;
+    left: 17px;
+    right: 17px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.history-topic-number {
+    width: 34px;
+    height: 34px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid rgba(228, 201, 140, 0.85);
+
+    color: #f0d49c;
+
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 14px;
+
+    background: rgba(8, 30, 45, 0.35);
+}
+
+.history-topic-label {
+    color: #ffffff;
+
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+
+    padding: 7px 10px;
+
+    background: rgba(8, 30, 45, 0.75);
+    border: 1px solid rgba(228, 201, 140, 0.35);
+}
+
+/* =====================================
+   CARD BOTTOM CONTENT
+===================================== */
+
+.history-topic-content {
+    position: absolute;
+    z-index: 2;
+
+    left: 19px;
+    right: 17px;
+    bottom: 17px;
+
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+
+    gap: 12px;
+}
+
+.history-topic-content h3 {
+    max-width: 85%;
+
+    margin: 0;
+
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(17px, 1.45vw, 21px);
+
+    font-weight: 600;
+    line-height: 1.35;
+
+    color: #ffffff;
+
+    transition: color 0.3s ease;
+}
+
+.history-topic-card:hover .history-topic-content h3 {
+    color: #e4c98c;
+}
+
+/* =====================================
+   CARD ARROW
+===================================== */
+
+.history-topic-arrow {
+    width: 37px;
+    height: 37px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid #c6a15b;
+
+    color: #e4c98c;
+
+    font-size: 17px;
+
+    transition: all 0.3s ease;
+}
+
+.history-topic-card:hover .history-topic-arrow {
+    background: #c6a15b;
+    color: #102238;
+
+    transform: translate(3px, -3px);
+}
+
+/* =====================================
+   ARCHIVE NOTE
+===================================== */
+
+.history-archive-note {
+    width: 100%;
+    padding: 0 clamp(20px, 3.5vw, 60px) 65px;
+
+    background: #f5f3ee;
+}
+
+.history-archive-inner {
+    width: 100%;
+    max-width: none;
+
+    margin: 0 auto;
+
+    padding: 30px 35px;
+
+    display: flex;
+    align-items: center;
+    gap: 25px;
+
+    background: #102238;
+    border-left: 4px solid #c6a15b;
+
+    box-shadow: 0 8px 25px rgba(16, 34, 56, 0.10);
+}
+
+.history-archive-icon {
+    width: 54px;
+    height: 54px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #e4c98c;
+    font-size: 25px;
+
+    border: 1px solid rgba(198, 161, 91, 0.5);
+}
+
+.history-archive-text {
+    flex: 1;
+}
+
+.history-archive-text>span {
+    color: #c6a15b;
+
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.history-archive-text h3 {
+    color: #ffffff;
+
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 21px;
+    font-weight: 600;
+
+    margin: 6px 0;
+}
+
+.history-archive-text p {
+    color: #aab9c4;
+
+    font-size: 11px;
+    line-height: 1.7;
+
+    margin: 0;
+}
+
+.history-archive-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+
+    flex-shrink: 0;
+
+    padding: 13px 18px;
+
+    background: #c6a15b;
+    border: 1px solid #c6a15b;
+
+    color: #102238;
+
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+
+    text-decoration: none;
+
+    transition: all 0.3s ease;
+}
+
+.history-archive-button:hover {
+    background: transparent;
+    color: #e4c98c;
+}
+
+.history-archive-button i {
+    font-size: 15px;
+    transition: transform 0.3s ease;
+}
+
+.history-archive-button:hover i {
+    transform: translateX(4px);
+}
+
+/* =====================================
+   LARGE DESKTOP
+===================================== */
+
+@media (min-width: 1600px) {
+
+    .history-topic-card {
+        height: 270px;
+    }
+
+    .history-topics-grid {
+        gap: 24px;
+    }
+}
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 1000px) {
+
+    .history-hero {
+        min-height: 290px;
+    }
+
+    .history-intro {
+        padding: 50px 5% 30px;
+    }
+
+    .history-intro-inner {
+        gap: 35px;
+    }
+
+    .history-topics-section {
+        padding: 25px 4% 55px;
+    }
+
+    .history-topics-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .history-topic-card {
+        height: 230px;
+    }
+
+    .history-archive-note {
+        padding: 0 4% 55px;
+    }
+}
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 650px) {
+
+    .history-hero {
+        min-height: 250px;
+        background-position: center;
+    }
+
+    .history-hero::before {
+        background: rgba(5, 19, 30, 0.72);
+    }
+
+    .history-hero-content {
+        padding: 35px 7%;
+    }
+
+    .history-ornament {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .history-hero-content h1 {
+        font-size: 48px;
+    }
+
+    .history-hero-content p {
+        font-size: 17px;
+    }
+
+    .history-hero-meta {
+        font-size: 7px;
+        letter-spacing: 1px;
+        gap: 8px;
+    }
+
+    .history-hero-caption {
+        display: none;
+    }
+
+    .history-intro {
+        padding: 40px 7% 25px;
+    }
+
+    .history-intro-inner {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .history-intro-heading h2 {
+        font-size: 30px;
+    }
+
+    .history-intro-description {
+        padding-left: 17px;
+    }
+
+    .history-topics-section {
+        padding: 20px 5% 45px;
+    }
+
+    .history-topics-grid {
+        grid-template-columns: 1fr;
+        gap: 17px;
+    }
+
+    .history-topic-card {
+        height: 225px;
+    }
+
+    .history-topic-content h3 {
+        font-size: 19px;
+    }
+
+    .history-archive-note {
+        padding: 0 5% 45px;
+    }
+
+    .history-archive-inner {
+        padding: 23px 20px;
+
+        align-items: flex-start;
+        flex-direction: column;
+
+        gap: 16px;
+    }
+
+    .history-archive-text h3 {
+        font-size: 19px;
+    }
+
+    .history-archive-button {
+        width: 100%;
+    }
+}
+
+/* =====================================
+   SMALL MOBILE
+===================================== */
+
+@media (max-width: 380px) {
+
+    .history-hero-content h1 {
+        font-size: 41px;
+    }
+
+    .history-topic-card {
+        height: 205px;
+    }
+
+    .history-topic-label {
+        font-size: 7px;
+        letter-spacing: 0.8px;
+    }
+
+    .history-topic-content h3 {
+        font-size: 17px;
+    }
+}
+
+/* =====================================
+   ACCESSIBILITY
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .history-topic-card,
+    .history-topic-card img,
+    .history-topic-arrow,
+    .history-archive-button,
+    .history-archive-button i {
+        transition: none;
+    }
+}

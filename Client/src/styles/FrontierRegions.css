@@ -1,0 +1,243 @@
+
+.regions-hero {
+  min-height: 440px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 8%;
+  text-align: center;
+  color: #fff;
+  background:
+    linear-gradient(rgba(9, 22, 36, 0.76), rgba(9, 22, 36, 0.82)),
+    url("/images/regions/Ladakh.jpeg") center 45% / cover no-repeat;
+}
+
+.regions-hero-content {
+  max-width: 850px;
+}
+
+.regions-hero-content > span,
+.regions-eyebrow,
+.frontier-sectors-heading > span {
+  color: #c49a55;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.regions-hero h1 {
+  margin: 22px 0;
+  font-family: Georgia, serif;
+  font-size: clamp(34px, 5vw, 58px);
+  line-height: 1.15;
+}
+
+.regions-hero p {
+  max-width: 680px;
+  margin: 0 auto;
+  color: #e0e5e9;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.regions-hero-link {
+  display: inline-flex;
+  gap: 12px;
+  align-items: center;
+  margin-top: 30px;
+  padding: 13px 22px;
+  color: #101d2b;
+  background: #c49a55;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.regions-hero-link:hover {
+  background: #fff;
+}
+
+.regions-introduction {
+  max-width: 850px;
+  margin: auto;
+  padding: 85px 25px;
+  text-align: center;
+}
+
+.regions-introduction h2,
+.frontier-sectors-heading h2 {
+  margin: 17px 0;
+  color: #101d2b;
+  font-family: Georgia, serif;
+  font-size: clamp(28px, 4vw, 40px);
+}
+
+.regions-introduction p,
+.frontier-sectors-heading p {
+  color: #68727c;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.frontier-sectors {
+  padding: 80px 8%;
+  background: #f5f4f0;
+}
+
+.frontier-sectors-heading {
+  max-width: 700px;
+  margin: 0 auto 45px;
+  text-align: center;
+}
+
+.frontier-region-grid {
+  max-width: 1250px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+}
+
+.frontier-region-card {
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #e8e5df;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.frontier-region-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(16, 29, 43, 0.12);
+}
+
+.frontier-region-image {
+  height: 260px;
+  position: relative;
+  overflow: hidden;
+}
+
+.frontier-region-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.frontier-region-card:hover .frontier-region-image img {
+  transform: scale(1.05);
+}
+
+.frontier-region-image > span {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  padding: 8px 13px;
+  color: #101d2b;
+  background: #c49a55;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.frontier-region-content {
+  padding: 28px;
+}
+
+.frontier-sector-label {
+  color: #a98242;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.frontier-region-content h3 {
+  margin: 12px 0;
+  color: #101d2b;
+  font-family: Georgia, serif;
+  font-size: 25px;
+  text-transform: capitalize;
+}
+
+.frontier-region-content > p {
+  min-height: 75px;
+  color: #68727c;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.frontier-highlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin: 20px 0;
+}
+
+.frontier-highlights span {
+  padding: 7px 11px;
+  color: #536170;
+  background: #f3f3f0;
+  font-size: 11px;
+}
+
+.frontier-explore-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+  color: #a98242;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.frontier-explore-link:hover {
+  color: #101d2b;
+}
+
+.regions-note {
+  max-width: 1100px;
+  margin: 55px auto;
+  padding: 0 25px;
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.regions-note i {
+  color: #a98242;
+  font-size: 20px;
+}
+
+.regions-note p {
+  margin: 0;
+  color: #68727c;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+  .regions-hero {
+    min-height: 380px;
+    padding: 65px 6%;
+  }
+
+  .frontier-sectors {
+    padding: 65px 6%;
+  }
+
+  .frontier-region-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .frontier-region-image {
+    height: 220px;
+  }
+
+  .frontier-region-content > p {
+    min-height: auto;
+  }
+
+  .regions-introduction {
+    padding: 65px 6%;
+  }
+}

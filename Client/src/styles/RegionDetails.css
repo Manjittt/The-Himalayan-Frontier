@@ -1,0 +1,338 @@
+/* =====================================
+   REGION DETAILS PAGE
+===================================== */
+
+.region-details-page {
+    width: 100%;
+    color: #101d2b;
+    background: #ffffff;
+}
+
+/* HERO SECTION */
+
+.region-details-hero {
+    min-height: 470px;
+    display: flex;
+    align-items: center;
+    padding: 80px 8%;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.region-details-hero-content {
+    max-width: 850px;
+    color: #ffffff;
+}
+
+.region-details-hero-content>span {
+    color: #c49a55;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.region-details-hero-content h1 {
+    margin: 20px 0 12px;
+    font-family: Georgia, serif;
+    font-size: clamp(40px, 6vw, 65px);
+    line-height: 1.15;
+}
+
+.region-details-hero-content p {
+    color: #e0e5e9;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.region-back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 25px;
+    padding: 12px 20px;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s ease;
+}
+
+.region-back-link:hover {
+    color: #101d2b;
+    background: #c49a55;
+    border-color: #c49a55;
+}
+
+/* COMMON SECTION HEADING */
+
+.region-detail-heading {
+    max-width: 750px;
+    margin: 0 auto 35px;
+    text-align: center;
+}
+
+.region-detail-heading>span {
+    color: #a98242;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.region-detail-heading h2 {
+    margin-top: 15px;
+    color: #101d2b;
+    font-family: Georgia, serif;
+    font-size: clamp(28px, 4vw, 40px);
+}
+
+/* OVERVIEW */
+
+.region-overview {
+    max-width: 950px;
+    margin: auto;
+    padding: 90px 25px;
+    text-align: center;
+}
+
+.region-overview p {
+    color: #68727c;
+    font-size: 15px;
+    line-height: 2;
+}
+
+/* GEOGRAPHY */
+
+.region-geography {
+    padding: 90px 8%;
+    background: #f5f4f0;
+}
+
+.region-detail-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.region-detail-text>span {
+    color: #a98242;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.region-detail-text h2 {
+    margin: 18px 0;
+    color: #101d2b;
+    font-family: Georgia, serif;
+    font-size: 38px;
+}
+
+.region-detail-text p {
+    color: #68727c;
+    font-size: 14px;
+    line-height: 2;
+}
+
+.region-detail-image {
+    height: 350px;
+    overflow: hidden;
+}
+
+.region-detail-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.region-detail-image:hover img {
+    transform: scale(1.05);
+}
+
+/* IMPORTANT PLACES */
+
+.region-places {
+    padding: 90px 8%;
+    background: #ffffff;
+}
+
+.region-place-grid {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.region-place-card {
+    min-height: 145px;
+    padding: 25px;
+    background: #f5f4f0;
+    border-bottom: 3px solid #c49a55;
+    transition: 0.3s ease;
+}
+
+.region-place-card:hover {
+    transform: translateY(-5px);
+    background: #101d2b;
+}
+
+.region-place-card span {
+    color: #a98242;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.region-place-card h3 {
+    margin-top: 20px;
+    color: #101d2b;
+    font-family: Georgia, serif;
+    font-size: 18px;
+}
+
+.region-place-card:hover h3 {
+    color: #ffffff;
+}
+
+/* HISTORY AND CULTURE */
+
+.region-history-culture {
+    padding: 90px 8%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 60px;
+    background: #f5f4f0;
+}
+
+.region-history-culture article {
+    max-width: 550px;
+}
+
+.region-history-culture article>span {
+    color: #a98242;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.region-history-culture h2 {
+    margin: 18px 0;
+    color: #101d2b;
+    font-family: Georgia, serif;
+    font-size: 30px;
+}
+
+.region-history-culture p {
+    color: #68727c;
+    font-size: 14px;
+    line-height: 2;
+}
+
+/* ARCHIVE CTA */
+
+.region-records-cta {
+    padding: 90px 8%;
+    text-align: center;
+    color: #ffffff;
+    background: #101d2b;
+}
+
+.region-records-cta>span {
+    color: #c49a55;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.region-records-cta h2 {
+    margin: 20px auto;
+    font-family: Georgia, serif;
+    font-size: clamp(28px, 4vw, 40px);
+}
+
+.region-records-cta p {
+    max-width: 650px;
+    margin: 0 auto;
+    color: #c5cdd5;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.region-records-cta a {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 30px;
+    padding: 14px 25px;
+    color: #101d2b;
+    background: #c49a55;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.region-records-cta a:hover {
+    color: #101d2b;
+    background: #ffffff;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 900px) {
+    .region-detail-container {
+        gap: 30px;
+    }
+
+    .region-place-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .region-history-culture {
+        gap: 35px;
+    }
+}
+
+@media (max-width: 650px) {
+    .region-details-hero {
+        min-height: 380px;
+        padding: 65px 6%;
+    }
+
+    .region-overview {
+        padding: 65px 6%;
+    }
+
+    .region-geography,
+    .region-places,
+    .region-history-culture {
+        padding: 65px 6%;
+    }
+
+    .region-detail-container {
+        grid-template-columns: 1fr;
+    }
+
+    .region-detail-image {
+        height: 250px;
+    }
+
+    .region-place-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .region-history-culture {
+        grid-template-columns: 1fr;
+    }
+
+    .region-records-cta {
+        padding: 70px 6%;
+    }
+}

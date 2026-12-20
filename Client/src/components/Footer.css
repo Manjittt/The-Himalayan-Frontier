@@ -1,0 +1,300 @@
+/* =====================================
+   THE HIMALAYAN FRONTIER - FOOTER
+   COMPACT NAVY & GOLD THEME
+===================================== */
+
+.site-footer {
+    background: #081e2d;
+    color: #ffffff;
+
+    padding: 48px 8% 18px;
+
+    font-family: "DM Sans", sans-serif;
+
+    border-top: 3px solid #c6a15b;
+}
+
+/* =====================================
+   FOOTER CONTAINER
+===================================== */
+
+.footer-container {
+    max-width: 1250px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 2.2fr 1fr 1fr 1fr;
+
+    gap: 38px;
+
+    padding-bottom: 38px;
+}
+
+/* =====================================
+   BRAND
+===================================== */
+
+.footer-brand {
+    max-width: 430px;
+}
+
+.footer-eyebrow {
+    display: inline-block;
+
+    color: #c6a15b;
+
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+
+    margin-bottom: 12px;
+}
+
+.footer-brand h2 {
+    font-family: "Playfair Display", Georgia, serif;
+
+    font-size: clamp(23px, 2.2vw, 30px);
+    font-weight: 700;
+    line-height: 1.3;
+
+    letter-spacing: 0.4px;
+
+    color: #ffffff;
+
+    margin: 0 0 13px;
+}
+
+.footer-brand h2 span {
+    color: #c6a15b;
+}
+
+.footer-brand p {
+    max-width: 360px;
+
+    color: #aab9c4;
+
+    font-size: 12px;
+    line-height: 1.8;
+
+    margin: 0;
+}
+
+.footer-brand-line {
+    width: 48px;
+    height: 2px;
+
+    background: #c6a15b;
+
+    margin: 17px 0 10px;
+}
+
+.footer-brand-note {
+    color: #8191a0;
+
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+    line-height: 1.7;
+}
+
+/* =====================================
+   NAVIGATION COLUMNS
+===================================== */
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    gap: 11px;
+}
+
+.footer-column h4 {
+    color: #c6a15b;
+
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+
+    margin: 4px 0 7px;
+}
+
+.footer-column a {
+    color: #aab9c4;
+
+    text-decoration: none;
+
+    font-size: 11px;
+
+    transition: all 0.3s ease;
+}
+
+.footer-column a:hover {
+    color: #e4c98c;
+    transform: translateX(4px);
+}
+
+/* =====================================
+   INFORMATION STRIP
+===================================== */
+
+.footer-information {
+    max-width: 1250px;
+
+    margin: 0 auto;
+    padding: 17px 0;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 20px;
+}
+
+.footer-info-item {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.footer-info-number {
+    font-family: "Playfair Display", Georgia, serif;
+
+    font-size: 27px;
+    color: #c6a15b;
+}
+
+.footer-info-item strong {
+    display: block;
+
+    color: #ffffff;
+
+    font-size: 9px;
+    letter-spacing: 0.8px;
+
+    margin-bottom: 4px;
+}
+
+.footer-info-item p {
+    color: #8191a0;
+
+    font-size: 10px;
+    line-height: 1.5;
+
+    margin: 0;
+}
+
+/* =====================================
+   COPYRIGHT
+===================================== */
+
+.footer-bottom {
+    max-width: 1250px;
+
+    margin: 0 auto;
+    padding-top: 17px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.footer-bottom p {
+    color: #8191a0;
+
+    font-size: 10px;
+
+    margin: 0;
+}
+
+.footer-bottom span {
+    color: #c6a15b;
+
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+/* =====================================
+   TABLET
+===================================== */
+
+@media (max-width: 1000px) {
+
+    .footer-container {
+        grid-template-columns: 2fr 1fr 1fr;
+        gap: 30px;
+
+        padding-bottom: 32px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+        max-width: 600px;
+    }
+}
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media (max-width: 650px) {
+
+    .site-footer {
+        padding: 38px 6% 18px;
+    }
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+
+        gap: 30px 22px;
+
+        padding-bottom: 28px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+    .footer-information {
+        grid-template-columns: 1fr;
+        gap: 15px;
+
+        padding: 16px 0;
+    }
+
+    .footer-info-number {
+        font-size: 25px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+
+        padding-top: 15px;
+    }
+}
+
+/* =====================================
+   SMALL MOBILE
+===================================== */
+
+@media (max-width: 380px) {
+
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-brand {
+        grid-column: auto;
+    }
+
+    .footer-column {
+        gap: 10px;
+    }
+}

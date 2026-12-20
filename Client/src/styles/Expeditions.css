@@ -1,0 +1,659 @@
+/* =========================================
+   THE HIMALAYAN FRONTIER
+   EXPEDITIONS PAGE - PREMIUM EDITORIAL DESIGN
+========================================= */
+
+.expeditions-page {
+    width: 100%;
+    background: #f5f3ee;
+    color: #102238;
+    overflow: hidden;
+    font-family: "DM Sans", sans-serif;
+}
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.expeditions-hero {
+    position: relative;
+    width: 100%;
+    min-height: 350px;
+    display: flex;
+    align-items: center;
+    background-image: url("/images/expeditions/expeditions-hero.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    overflow: hidden;
+}
+
+.expeditions-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(90deg,
+            rgba(5, 19, 30, 0.90) 0%,
+            rgba(5, 19, 30, 0.68) 48%,
+            rgba(5, 19, 30, 0.20) 100%);
+}
+
+.expeditions-hero-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 60px 7%;
+    color: #ffffff;
+    box-sizing: border-box;
+}
+
+.expeditions-eyebrow {
+    display: block;
+    color: #d2ad69;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3.5px;
+    margin-bottom: 17px;
+}
+
+.expeditions-hero-content h1 {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(58px, 7vw, 88px);
+    font-weight: 700;
+    line-height: 1.05;
+    color: #ffffff;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin: 0 0 18px;
+    text-shadow: 0 4px 15px rgba(0, 0, 0, 0.35);
+}
+
+.expeditions-hero-content p {
+    max-width: 650px;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(18px, 2vw, 24px);
+    font-style: italic;
+    line-height: 1.6;
+    color: #e4c98c;
+    margin: 0;
+}
+
+.expeditions-hero-decoration {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 200px;
+    margin-top: 22px;
+    color: #d2ad69;
+}
+
+.expeditions-hero-decoration span {
+    flex: 1;
+    height: 2px;
+    background: #c6a15b;
+}
+
+.expeditions-hero-decoration i {
+    font-size: 20px;
+}
+
+.expeditions-hero-meta {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 13px;
+    margin-top: 28px;
+    color: #d8dfe4;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.expeditions-meta-divider {
+    width: 25px;
+    height: 1px;
+    background: #c6a15b;
+}
+
+/* =========================================
+   COLLECTION SECTION
+========================================= */
+
+.expeditions-collections {
+    width: 100%;
+    padding: 35px 1% 70px;
+    background: #f5f3ee;
+    box-sizing: border-box;
+}
+
+/* =========================================
+   COLLECTION HEADING
+========================================= */
+
+.expeditions-section-heading {
+    width: 100%;
+    max-width: 1800px;
+    margin: 0 auto 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 35px;
+}
+
+.expeditions-section-label {
+    display: inline-block;
+    color: #a98249;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    margin-bottom: 13px;
+}
+
+.expeditions-section-heading h2 {
+    font-family: "Playfair Display", Georgia, serif;
+    color: #102238;
+    font-size: clamp(30px, 3vw, 42px);
+    font-weight: 600;
+    line-height: 1.25;
+    margin: 0;
+}
+
+.expeditions-section-heading h2 span {
+    color: #a98249;
+    font-style: italic;
+}
+
+.expeditions-section-heading>p {
+    max-width: 440px;
+    color: #687582;
+    font-size: 12px;
+    line-height: 1.9;
+    margin: 0 0 5px;
+}
+
+/* =========================================
+   EXPEDITION GRID - WIDER LAYOUT
+========================================= */
+
+.expeditions-grid {
+    width: 100%;
+    max-width: 1900px;
+    margin: 0 auto;
+    padding: 0 3px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    align-items: stretch;
+    box-sizing: border-box;
+}
+
+/* =========================================
+   EXPEDITION CARDS
+========================================= */
+
+.expedition-card {
+    position: relative;
+    padding: 110px;
+    margin: 0;
+    width: 100%;
+    height: 250px;
+    min-width: 0;
+    display: block;
+    overflow: hidden;
+    isolation: isolate;
+    background: #102238;
+    border: 1px solid rgba(198, 161, 91, 0.8);
+    border-radius: 6px;
+    text-decoration: none;
+    box-shadow: 0 5px 18px rgba(16, 34, 56, 0.12);
+    transition:
+        border-color 0.35s ease,
+        box-shadow 0.35s ease,
+        transform 0.35s ease;
+}
+
+.expedition-card img {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    transition: transform 0.7s ease;
+}
+
+.expedition-card:hover {
+    border-color: #e4c98c;
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(16, 34, 56, 0.20);
+}
+
+.expedition-card:hover img {
+    transform: scale(1.08);
+}
+
+/* =========================================
+   CARD OVERLAY
+========================================= */
+
+.expedition-card-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(to top,
+            rgba(5, 19, 30, 0.98) 0%,
+            rgba(8, 30, 45, 0.78) 35%,
+            rgba(8, 30, 45, 0.30) 70%,
+            rgba(8, 30, 45, 0.05) 100%);
+    transition: background 0.35s ease;
+}
+
+.expedition-card:hover .expedition-card-overlay {
+    background: linear-gradient(to top,
+            rgba(5, 19, 30, 0.98) 0%,
+            rgba(8, 30, 45, 0.72) 45%,
+            rgba(8, 30, 45, 0.18) 100%);
+}
+
+/* GOLD TOP ACCENT */
+
+.expedition-card::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 3px;
+    background: #e4c98c;
+    z-index: 3;
+    transition: width 0.4s ease;
+}
+
+.expedition-card:hover::after {
+    width: 100%;
+}
+
+/* =========================================
+   CARD TOP INFORMATION
+========================================= */
+
+.expedition-card-top {
+    position: absolute;
+    z-index: 2;
+    top: 17px;
+    left: 17px;
+    right: 17px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.expedition-card-number {
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(228, 201, 140, 0.85);
+    border-radius: 50%;
+    background: rgba(8, 30, 45, 0.55);
+    color: #f0d49c;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 14px;
+}
+
+.expedition-card-label {
+    color: #ffffff;
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+    padding: 8px 11px;
+    background: rgba(8, 30, 45, 0.75);
+    border: 1px solid rgba(228, 201, 140, 0.4);
+    border-radius: 2px;
+}
+
+/* =========================================
+   CARD BOTTOM CONTENT
+========================================= */
+
+.expedition-card-content {
+    position: absolute;
+    z-index: 2;
+    left: 20px;
+    right: 19px;
+    bottom: 19px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 14px;
+}
+
+.expedition-card-content>div:first-child {
+    flex: 1;
+    min-width: 0;
+}
+
+.expedition-card-content h3 {
+    max-width: 100%;
+    margin: 0 0 11px;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(18px, 1.5vw, 22px);
+    font-weight: 600;
+    line-height: 1.4;
+    color: #ffffff;
+    transition: color 0.3s ease;
+}
+
+.expedition-card:hover .expedition-card-content h3 {
+    color: #e4c98c;
+}
+
+.expedition-card-explore {
+    display: inline-block;
+    color: #e4c98c;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+    border-top: 1px solid rgba(198, 161, 91, 0.6);
+    padding-top: 10px;
+}
+
+/* =========================================
+   CARD ARROW
+========================================= */
+
+.expedition-card-arrow {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #c6a15b;
+    border-radius: 50%;
+    background: rgba(8, 30, 45, 0.45);
+    color: #e4c98c;
+    font-size: 17px;
+    transition: all 0.3s ease;
+}
+
+.expedition-card:hover .expedition-card-arrow {
+    background: #c6a15b;
+    color: #102238;
+    transform: translate(3px, -3px);
+}
+
+/* =========================================
+   WIDE SEVENTH CARD
+========================================= */
+
+.expedition-wide-card {
+    grid-column: 1 / -1;
+    height: 190px;
+}
+
+.expedition-wide-card img {
+    object-position: center 45%;
+}
+
+.expedition-wide-card .expedition-card-content {
+    max-width: 650px;
+}
+
+/* =========================================
+   BOTTOM ARCHIVE INFORMATION
+========================================= */
+
+.expeditions-bottom-note {
+    width: 100%;
+    max-width: 1800px;
+    margin: 30px auto 0;
+    padding-top: 17px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    border-top: 1px solid rgba(16, 34, 56, 0.15);
+    color: #8b795b;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+/* =========================================
+   LARGE SCREEN
+========================================= */
+
+@media (min-width: 1600px) {
+
+    .expeditions-collections {
+        padding-left: 1%;
+        padding-right: 1%;
+    }
+
+    .expeditions-grid {
+        max-width: 1900px;
+        gap: 12px;
+    }
+
+    .expedition-card {
+        height: 310px;
+    }
+
+    .expedition-wide-card {
+        height: 195px;
+    }
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .expeditions-hero {
+        min-height: 300px;
+    }
+
+    .expeditions-collections {
+        padding: 48px 3% 55px;
+    }
+
+    .expeditions-section-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+        margin-bottom: 30px;
+    }
+
+    .expeditions-section-heading>p {
+        max-width: 650px;
+    }
+
+    .expeditions-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+    }
+
+    .expedition-card {
+        height: 260px;
+    }
+
+    .expedition-wide-card {
+        grid-column: 1 / -1;
+        height: 175px;
+    }
+
+    .expedition-card-content h3 {
+        font-size: 19px;
+    }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 650px) {
+
+    .expeditions-hero {
+        min-height: 255px;
+        background-position: center;
+    }
+
+    .expeditions-hero::before {
+        background: rgba(5, 19, 30, 0.72);
+    }
+
+    .expeditions-hero-content {
+        padding: 38px 7%;
+    }
+
+    .expeditions-eyebrow {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .expeditions-hero-content h1 {
+        font-size: 46px;
+        letter-spacing: 1px;
+    }
+
+    .expeditions-hero-content p {
+        font-size: 17px;
+    }
+
+    .expeditions-hero-decoration {
+        width: 150px;
+    }
+
+    .expeditions-hero-meta {
+        margin-top: 22px;
+        font-size: 7px;
+        letter-spacing: 1px;
+        gap: 8px;
+    }
+
+    .expeditions-collections {
+        padding: 40px 5% 45px;
+    }
+
+    .expeditions-section-heading {
+        gap: 13px;
+        margin-bottom: 24px;
+    }
+
+    .expeditions-section-heading h2 {
+        font-size: 30px;
+    }
+
+    .expeditions-section-heading>p {
+        font-size: 11px;
+        line-height: 1.8;
+    }
+
+    .expeditions-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .expedition-card {
+        height: 250px;
+    }
+
+    .expedition-wide-card {
+        grid-column: auto;
+        height: 250px;
+    }
+
+    .expedition-card-content {
+        left: 16px;
+        right: 15px;
+        bottom: 16px;
+        gap: 10px;
+    }
+
+    .expedition-card-content h3 {
+        font-size: 19px;
+    }
+
+    .expedition-card-arrow {
+        width: 36px;
+        height: 36px;
+    }
+
+    .expeditions-bottom-note {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+        line-height: 1.7;
+    }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+    .expeditions-hero-content h1 {
+        font-size: 39px;
+    }
+
+    .expeditions-hero-content p {
+        font-size: 15px;
+    }
+
+    .expeditions-collections {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+    .expedition-card,
+    .expedition-wide-card {
+        height: 220px;
+    }
+
+    .expedition-card-top {
+        top: 13px;
+        left: 13px;
+        right: 13px;
+    }
+
+    .expedition-card-label {
+        font-size: 7px;
+        letter-spacing: 0.8px;
+    }
+
+    .expedition-card-content h3 {
+        font-size: 17px;
+    }
+
+    .expedition-card-content {
+        left: 13px;
+        right: 13px;
+        bottom: 13px;
+    }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .expedition-card,
+    .expedition-card img,
+    .expedition-card::after,
+    .expedition-card-arrow,
+    .expedition-card-content h3 {
+        transition: none;
+    }
+}

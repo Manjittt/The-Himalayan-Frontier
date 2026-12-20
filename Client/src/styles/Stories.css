@@ -1,0 +1,756 @@
+/* =========================================
+   THE HIMALAYAN FRONTIER
+   STORIES PAGE
+   NAVY & GOLD THEME
+========================================= */
+
+.stories-page {
+    width: 100%;
+    background: #f5f3ee;
+    color: #102238;
+    overflow: hidden;
+    font-family: "DM Sans", sans-serif;
+}
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.stories-hero {
+    position: relative;
+    width: 100%;
+    min-height: 340px;
+    display: flex;
+    align-items: center;
+
+    background-image:
+        linear-gradient(90deg,
+            rgba(5, 19, 30, 0.88) 0%,
+            rgba(5, 19, 30, 0.65) 35%,
+            rgba(5, 19, 30, 0.18) 80%),
+        url("https://i.pinimg.com/736x/dc/ac/fd/dcacfd8b97acd905ee65aab948960350.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.stories-hero-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 55px 5%;
+    color: #ffffff;
+    box-sizing: border-box;
+}
+
+.stories-hero-eyebrow {
+    display: block;
+    margin-bottom: 8px;
+    color: #e4c98c;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.stories-hero h1 {
+    margin: 0 0 15px;
+    color: #ffffff;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(48px, 6vw, 76px);
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.stories-hero p {
+    margin: 0;
+    color: #e4c98c;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(17px, 1.8vw, 23px);
+    font-style: italic;
+    line-height: 1.6;
+}
+
+.stories-title-decoration {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 220px;
+    margin-top: 22px;
+    color: #c6a15b;
+}
+
+.stories-title-decoration span {
+    flex: 1;
+    height: 2px;
+    background: #c6a15b;
+}
+
+.stories-title-decoration i {
+    font-size: 22px;
+}
+
+/* =========================================
+   BREADCRUMB
+========================================= */
+
+.stories-breadcrumb {
+    min-height: 38px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 7px 4%;
+    background: #102238;
+    color: #ffffff;
+    font-size: 12px;
+}
+
+.stories-breadcrumb a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #ffffff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.stories-breadcrumb a i {
+    color: #c6a15b;
+}
+
+.stories-breadcrumb a:hover {
+    color: #e4c98c;
+}
+
+.stories-breadcrumb>i {
+    color: #c6a15b;
+    font-size: 11px;
+}
+
+.stories-breadcrumb span {
+    color: #e4c98c;
+}
+
+/* =========================================
+   MAIN CONTENT
+========================================= */
+
+.stories-collections {
+    width: 100%;
+    max-width: 1800px;
+    margin: 0 auto;
+    padding: 35px 3% 0;
+    box-sizing: border-box;
+}
+
+/* =========================================
+   STORY CARDS GRID
+========================================= */
+
+.stories-grid {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    align-items: stretch;
+    box-sizing: border-box;
+}
+
+/* =========================================
+   STORY CARD
+========================================= */
+
+.story-card {
+    position: relative;
+    width: 100%;
+    height: 245px;
+    min-width: 0;
+    display: block;
+    overflow: hidden;
+    isolation: isolate;
+
+    background: #102238;
+    border: 1px solid rgba(198, 161, 91, 0.8);
+    border-radius: 6px;
+
+    text-decoration: none;
+    box-shadow: 0 5px 18px rgba(16, 34, 56, 0.10);
+
+    transition:
+        border-color 0.35s ease,
+        box-shadow 0.35s ease,
+        transform 0.35s ease;
+}
+
+.story-card>img {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+
+    transition: transform 0.7s ease;
+}
+
+.story-card:hover {
+    border-color: #a98249;
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(16, 34, 56, 0.19);
+}
+
+.story-card:hover>img {
+    transform: scale(1.08);
+}
+
+/* =========================================
+   CARD OVERLAY
+========================================= */
+
+.story-card-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    background: linear-gradient(to top,
+            rgba(8, 30, 45, 0.96) 0%,
+            rgba(8, 30, 45, 0.72) 45%,
+            rgba(8, 30, 45, 0.12) 100%);
+}
+
+/* =========================================
+   CARD NUMBER
+========================================= */
+
+.story-card-number {
+    position: absolute;
+    top: 15px;
+    right: 16px;
+
+    color: #e4c98c;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+/* =========================================
+   CARD CONTENT
+========================================= */
+
+.story-card-content {
+    position: absolute;
+    z-index: 2;
+    inset: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+
+    padding: 18px;
+    color: #ffffff;
+    box-sizing: border-box;
+}
+
+.story-card-icon {
+    width: 55px;
+    height: 55px;
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 2px solid #c6a15b;
+    border-radius: 50%;
+
+    background: rgba(8, 30, 45, 0.85);
+    color: #e4c98c;
+
+    transition: all 0.3s ease;
+}
+
+.story-card-icon i {
+    font-size: 25px;
+}
+
+.story-card:hover .story-card-icon {
+    background: #c6a15b;
+    color: #102238;
+    transform: rotate(-5deg);
+}
+
+.story-card-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.story-card-text h3 {
+    margin: 0 0 8px;
+    color: #ffffff;
+
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(16px, 1.3vw, 20px);
+    font-weight: 600;
+    line-height: 1.35;
+
+    transition: color 0.3s ease;
+}
+
+.story-card-text p {
+    margin: 0;
+    color: #d8dfe4;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.story-card:hover .story-card-text h3 {
+    color: #e4c98c;
+}
+
+/* =========================================
+   EXPLORE BUTTON
+========================================= */
+
+.story-card-button {
+    min-width: 82px;
+    height: 35px;
+    flex-shrink: 0;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+
+    padding: 0 11px;
+    border-radius: 25px;
+
+    background: #e4c98c;
+    color: #102238;
+
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+
+    transition: all 0.3s ease;
+}
+
+.story-card-button i {
+    font-size: 13px;
+}
+
+.story-card:hover .story-card-button {
+    background: #ffffff;
+    transform: translateX(3px);
+}
+
+/* =========================================
+   INFORMATION PANELS
+========================================= */
+
+.stories-information {
+    width: 100%;
+    max-width: 1800px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1.3fr 1fr;
+    gap: 22px;
+    align-items: stretch;
+
+    padding: 30px 3% 65px;
+    box-sizing: border-box;
+}
+
+.stories-info-card {
+    min-width: 0;
+    min-height: 260px;
+    height: 100%;
+    overflow: hidden;
+
+    border: 1px solid rgba(198, 161, 91, 0.8);
+    border-radius: 5px;
+
+    background: #ffffff;
+    box-shadow: 0 5px 18px rgba(16, 34, 56, 0.10);
+}
+
+/* =========================================
+   PANEL HEADINGS
+========================================= */
+
+.stories-info-heading {
+    min-height: 48px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 12px 16px;
+    background: #102238;
+    color: #ffffff;
+}
+
+.stories-info-heading i {
+    color: #c6a15b;
+    font-size: 19px;
+}
+
+.stories-info-heading h3 {
+    margin: 0;
+    color: #ffffff;
+
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/* =========================================
+   ABOUT STORIES PANEL
+========================================= */
+
+.stories-about-content {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.stories-about-image {
+    width: 100%;
+    height: 145px;
+    flex-shrink: 0;
+    margin-bottom: 15px;
+
+    border: 1px solid rgba(198, 161, 91, 0.5);
+    border-radius: 3px;
+
+    background:
+        url("/images/stories/about-stories.jpg") center / cover no-repeat;
+}
+
+.stories-about-text p {
+    margin: 0 0 15px;
+    color: #687582;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.stories-info-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+
+    padding: 10px 16px;
+    border-radius: 25px;
+
+    background: #c6a15b;
+    color: #102238;
+
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+
+    transition: all 0.3s ease;
+}
+
+.stories-info-button:hover {
+    background: #102238;
+    color: #ffffff;
+}
+
+/* =========================================
+   FEATURED STORY PANEL
+========================================= */
+
+.stories-featured-content {
+    display: grid;
+    grid-template-columns: 42% 58%;
+    height: calc(100% - 48px);
+}
+
+.stories-featured-content>img {
+    width: 100%;
+    height: 100%;
+    min-height: 210px;
+    display: block;
+    object-fit: cover;
+}
+
+.stories-featured-content>div {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 18px;
+}
+
+.stories-featured-label {
+    margin-bottom: 8px;
+    color: #a98249;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.stories-featured-content h4 {
+    margin: 0 0 10px;
+    color: #102238;
+
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 17px;
+    line-height: 1.4;
+}
+
+.stories-featured-content p {
+    margin: 0 0 15px;
+    color: #687582;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.stories-featured-content a {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+
+    color: #102238;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+
+    transition: color 0.3s ease;
+}
+
+.stories-featured-content a i {
+    color: #a98249;
+}
+
+.stories-featured-content a:hover {
+    color: #a98249;
+}
+
+/* =========================================
+   QUICK FACTS PANEL
+========================================= */
+
+.stories-facts-card ul {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    margin: 0;
+    padding: 22px 18px;
+    list-style: none;
+}
+
+.stories-facts-card li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+
+    color: #354354;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.stories-facts-card li i {
+    margin-top: 4px;
+    color: #a98249;
+    font-size: 10px;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .stories-hero {
+        min-height: 290px;
+    }
+
+    .stories-collections {
+        padding: 30px 3% 0;
+    }
+
+    .stories-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .story-card {
+        height: 225px;
+    }
+
+    .stories-information {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+        padding: 25px 3% 55px;
+    }
+
+    .stories-featured-card {
+        grid-column: 1 / -1;
+    }
+
+    .stories-featured-content>img {
+        min-height: 200px;
+    }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 650px) {
+
+    .stories-hero {
+        min-height: 250px;
+        background-position: center;
+    }
+
+    .stories-hero-content {
+        padding: 35px 7%;
+    }
+
+    .stories-hero h1 {
+        font-size: 43px;
+    }
+
+    .stories-hero p {
+        font-size: 16px;
+    }
+
+    .stories-collections {
+        padding: 25px 16px 0;
+    }
+
+    .stories-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .story-card {
+        height: 210px;
+    }
+
+    .story-card-content {
+        padding: 15px;
+        gap: 10px;
+    }
+
+    .story-card-icon {
+        width: 48px;
+        height: 48px;
+    }
+
+    .story-card-icon i {
+        font-size: 22px;
+    }
+
+    .story-card-text h3 {
+        font-size: 17px;
+    }
+
+    .story-card-text p {
+        font-size: 11px;
+    }
+
+    .story-card-button {
+        min-width: 70px;
+        height: 32px;
+        font-size: 10px;
+    }
+
+    .stories-information {
+        grid-template-columns: 1fr;
+        gap: 16px;
+        padding: 22px 16px 45px;
+    }
+
+    .stories-featured-card {
+        grid-column: auto;
+    }
+
+    .stories-featured-content {
+        grid-template-columns: 1fr;
+        height: auto;
+    }
+
+    .stories-featured-content>img {
+        min-height: 180px;
+        height: 180px;
+    }
+
+    .stories-featured-content h4 {
+        font-size: 16px;
+    }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+    .stories-hero h1 {
+        font-size: 36px;
+    }
+
+    .story-card {
+        height: 185px;
+    }
+
+    .story-card-content {
+        padding: 12px;
+        gap: 8px;
+    }
+
+    .story-card-icon {
+        width: 42px;
+        height: 42px;
+    }
+
+    .story-card-icon i {
+        font-size: 19px;
+    }
+
+    .story-card-text h3 {
+        font-size: 14px;
+    }
+
+    .story-card-text p {
+        font-size: 10px;
+    }
+
+    .story-card-button {
+        min-width: 60px;
+        padding: 0 8px;
+        font-size: 9px;
+    }
+
+    .stories-featured-content>img {
+        height: 160px;
+        min-height: 160px;
+    }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .story-card,
+    .story-card>img,
+    .story-card-icon,
+    .story-card-button,
+    .stories-info-button,
+    .stories-featured-content a {
+        transition: none;
+    }
+}

@@ -1,0 +1,903 @@
+/* =========================================
+   THE HIMALAYAN FRONTIER
+   GEOGRAPHY PAGE - PREMIUM DESIGN
+========================================= */
+
+.geography-page {
+    width: 100%;
+    background: #f5f3ee;
+    color: #102238;
+    overflow: hidden;
+    font-family: "DM Sans", sans-serif;
+}
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.geography-hero {
+    position: relative;
+    width: 100%;
+    min-height: 340px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background-image: url("https://i.pinimg.com/1200x/de/11/21/de112150c9dca24e8867e5a4a800a9c3.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.geography-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(90deg,
+            rgba(5, 19, 30, 0.78) 0%,
+            rgba(5, 19, 30, 0.48) 40%,
+            rgba(5, 19, 30, 0.05) 100%);
+}
+
+.geography-hero-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 55px 6%;
+    color: #ffffff;
+    box-sizing: border-box;
+}
+
+.geography-hero h1 {
+    margin: 0 0 15px;
+    color: #ffffff;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(55px, 7vw, 85px);
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: 1px;
+    text-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.geography-hero p {
+    margin: 0;
+    color: #e4c98c;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(17px, 2vw, 23px);
+    font-style: italic;
+    line-height: 1.55;
+}
+
+.geography-hero-decoration {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 220px;
+    margin-top: 22px;
+    color: #c6a15b;
+}
+
+.geography-hero-decoration span {
+    flex: 1;
+    height: 2px;
+    background: #c6a15b;
+}
+
+.geography-hero-decoration i {
+    font-size: 22px;
+}
+
+/* =========================================
+   BREADCRUMB
+========================================= */
+
+.geography-breadcrumb {
+    min-height: 36px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 2%;
+    background: #102238;
+    color: #ffffff;
+    font-size: 11px;
+}
+
+.geography-breadcrumb a {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.geography-breadcrumb a:hover {
+    color: #e4c98c;
+}
+
+.geography-breadcrumb a i,
+.geography-breadcrumb span {
+    color: #e4c98c;
+}
+
+.geography-breadcrumb>i {
+    color: #c6a15b;
+    font-size: 9px;
+}
+
+/* =========================================
+   MAIN CONTENT
+========================================= */
+
+.geography-content {
+    width: 100%;
+    max-width: 1800px;
+    margin: 0 auto;
+    padding: 16px 1.5% 50px;
+    box-sizing: border-box;
+}
+
+/* =========================================
+   TOPIC GRID
+========================================= */
+
+.geography-main-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-auto-rows: 190px;
+    gap: 12px;
+    align-items: stretch;
+}
+
+.geography-topics {
+    display: contents;
+}
+
+/* =========================================
+   GEOGRAPHY TOPIC CARDS
+========================================= */
+
+.geography-topic-card {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    min-height: 0;
+    display: block;
+    overflow: hidden;
+    isolation: isolate;
+    box-sizing: border-box;
+
+    background: #081e2d;
+    border: 2px solid rgba(198, 161, 91, 0.8);
+    border-radius: 7px;
+
+    text-decoration: none;
+    box-shadow: 0 5px 16px rgba(16, 34, 56, 0.14);
+
+    transition:
+        transform 0.35s ease,
+        border-color 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.geography-topic-card>img {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.65s ease;
+}
+
+.geography-topic-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(to top,
+            rgba(5, 19, 30, 0.97) 0%,
+            rgba(8, 30, 45, 0.83) 38%,
+            rgba(8, 30, 45, 0.28) 75%,
+            rgba(8, 30, 45, 0.04) 100%);
+}
+
+/* GOLD ACCENT */
+
+.geography-topic-card::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 3px;
+    z-index: 3;
+    background: #e4c98c;
+    transition: width 0.4s ease;
+}
+
+.geography-topic-card:hover::after {
+    width: 100%;
+}
+
+/* CARD HOVER */
+
+.geography-topic-card:hover {
+    transform: translateY(-4px);
+    border-color: #e4c98c;
+    box-shadow: 0 13px 28px rgba(16, 34, 56, 0.22);
+}
+
+.geography-topic-card:hover>img {
+    transform: scale(1.07);
+}
+
+/* =========================================
+   CARD CONTENT
+========================================= */
+
+.geography-topic-content {
+    position: absolute;
+    z-index: 2;
+    left: 16px;
+    right: 16px;
+    bottom: 16px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+
+    color: #ffffff;
+    box-sizing: border-box;
+}
+
+/* ICON */
+
+.geography-topic-icon {
+    width: 58px;
+    height: 58px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 2px solid #c6a15b;
+    border-radius: 50%;
+    background: rgba(8, 30, 45, 0.88);
+    color: #e4c98c;
+    transition: all 0.3s ease;
+}
+
+.geography-topic-icon i {
+    font-size: 27px;
+}
+
+.geography-topic-card:hover .geography-topic-icon {
+    background: #c6a15b;
+    color: #102238;
+    transform: rotate(-6deg);
+}
+
+/* TEXT */
+
+.geography-topic-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.geography-topic-text h3 {
+    margin: 0 0 6px;
+    color: #ffffff;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(16px, 1.3vw, 20px);
+    font-weight: 700;
+    line-height: 1.4;
+    transition: color 0.3s ease;
+}
+
+.geography-topic-text p {
+    margin: 0;
+    color: #e1e7eb;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.geography-topic-card:hover .geography-topic-text h3 {
+    color: #e4c98c;
+}
+
+/* =========================================
+   EXPLORE BUTTON
+========================================= */
+
+.geography-explore-button {
+    min-width: 95px;
+    height: 38px;
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+
+    padding: 0 12px;
+    border: 1px solid #e4c98c;
+    border-radius: 25px;
+
+    background: #e4c98c;
+    color: #102238;
+
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+    transition: all 0.3s ease;
+}
+
+.geography-explore-button i {
+    font-size: 13px;
+}
+
+.geography-topic-card:hover .geography-explore-button {
+    background: #ffffff;
+    border-color: #ffffff;
+    transform: translateX(3px);
+}
+
+/* =========================================
+   QUICK FACTS
+========================================= */
+
+.geography-quick-facts {
+    grid-column: 3;
+    grid-row: 2;
+
+    width: 100%;
+    height: 190px;
+    min-height: 0;
+    overflow: hidden;
+    box-sizing: border-box;
+
+    border: 1px solid rgba(198, 161, 91, 0.8);
+    border-radius: 7px;
+
+    background: #ffffff;
+    box-shadow: 0 5px 16px rgba(16, 34, 56, 0.12);
+}
+
+.geography-quick-facts h3 {
+    height: 40px;
+    min-height: 40px;
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    margin: 0;
+    padding: 8px 14px;
+
+    background: #081e2d;
+    color: #ffffff;
+
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 17px;
+}
+
+.geography-quick-facts h3 i {
+    color: #e4c98c;
+    font-size: 19px;
+}
+
+.geography-facts-list {
+    display: flex;
+    flex-direction: column;
+    padding: 4px 10px;
+}
+
+.geography-fact {
+    height: 35px;
+    min-height: 35px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 3px 5px;
+    box-sizing: border-box;
+    border-bottom: 1px solid #e8e4dc;
+}
+
+.geography-fact:last-child {
+    border-bottom: none;
+}
+
+.geography-fact>i {
+    width: 27px;
+    height: 27px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #a98249;
+    font-size: 16px;
+}
+
+.geography-fact div {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.geography-fact strong {
+    color: #102238;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.geography-fact span {
+    color: #687582;
+    font-size: 10px;
+    line-height: 1.3;
+}
+
+/* =========================================
+   LOWER CONTENT GRID
+========================================= */
+
+.geography-lower-grid {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 0.95fr 1.3fr 0.65fr;
+    gap: 12px;
+    margin-top: 14px;
+    align-items: stretch;
+}
+
+/* COMMON PANEL */
+
+.geography-about,
+.geography-region-panel,
+.geography-quote {
+    min-width: 0;
+    overflow: hidden;
+
+    border: 1px solid rgba(198, 161, 91, 0.75);
+    border-radius: 7px;
+
+    background: #ffffff;
+    box-shadow: 0 5px 16px rgba(16, 34, 56, 0.12);
+}
+
+/* =========================================
+   PANEL HEADINGS
+========================================= */
+
+.geography-panel-heading {
+    min-height: 46px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 11px 15px;
+    background: #081e2d;
+    color: #ffffff;
+}
+
+.geography-panel-heading i {
+    color: #e4c98c;
+    font-size: 18px;
+}
+
+.geography-panel-heading h3 {
+    margin: 0;
+    color: #ffffff;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+/* =========================================
+   ABOUT GEOGRAPHY
+========================================= */
+
+.geography-about-content {
+    padding: 16px;
+    
+}
+
+.geography-about-content p {
+    margin: 0 0 12px;
+    color: #344454;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.geography-about-content ul {
+    margin: 0 0 14px;
+    padding: 0;
+    list-style: none;
+}
+
+.geography-about-content li {
+    margin-bottom: 7px;
+    color: #102238;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.geography-about-content li::before {
+    content: "»";
+    margin-right: 7px;
+    color: #c6a15b;
+    font-size: 16px;
+}
+
+.geography-about-content img {
+    display: block;
+    width: 100%;
+    height: 135px;
+    object-fit: cover;
+    object-position: center;
+    border: 1px solid rgba(198, 161, 91, 0.5);
+    border-radius: 4px;
+}
+
+/* =========================================
+   INTERACTIVE REGION
+========================================= */
+
+.geography-region-image {
+    position: relative;
+    min-height: 290px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+    padding: 20px;
+    overflow: hidden;
+
+    background-image:
+        linear-gradient(to top,
+            rgba(8, 30, 45, 0.92) 0%,
+            rgba(8, 30, 45, 0.45) 55%,
+            rgba(8, 30, 45, 0.08) 100%),
+        url("/images/geography/himalayan-region.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.geography-region-description {
+    position: relative;
+    z-index: 2;
+    width: 70%;
+}
+
+.geography-region-description p {
+    margin: 0 0 13px;
+    color: #ffffff;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 15px;
+    font-style: italic;
+    line-height: 1.6;
+}
+
+.geography-map-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 9px 15px;
+    border: 1px solid #e4c98c;
+    border-radius: 22px;
+    background: #102238;
+    color: #e4c98c;
+    font-size: 11px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.geography-map-button:hover {
+    background: #e4c98c;
+    color: #102238;
+}
+
+/* REGION CATEGORIES */
+
+.geography-region-categories {
+    min-height: 58px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 9px 5px;
+    background: #081e2d;
+}
+
+.geography-region-categories div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    border-right: 1px solid rgba(228, 201, 140, 0.3);
+    color: #ffffff;
+}
+
+.geography-region-categories div:last-child {
+    border-right: none;
+}
+
+.geography-region-categories i {
+    color: #e4c98c;
+    font-size: 19px;
+}
+
+.geography-region-categories span {
+    color: #ffffff;
+    font-size: 10px;
+}
+
+/* =========================================
+   QUOTE PANEL
+========================================= */
+
+.geography-quote {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 20px;
+
+    background: linear-gradient(145deg,
+            #fffdf8,
+            #f5e8cc);
+}
+
+.geography-quote>i {
+    display: block;
+    margin-bottom: 10px;
+    color: #c6a15b;
+    font-size: 29px;
+}
+
+.geography-quote p {
+    margin: 0 0 14px;
+    color: #102238;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 16px;
+    font-style: italic;
+    line-height: 1.7;
+}
+
+.geography-quote span {
+    display: block;
+    width: 45px;
+    height: 2px;
+    background: #c6a15b;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .geography-hero {
+        min-height: 290px;
+    }
+
+    .geography-content {
+        padding: 15px 2% 45px;
+    }
+
+    .geography-main-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-auto-rows: 180px;
+        gap: 12px;
+    }
+
+    .geography-topic-card {
+        height: 100%;
+    }
+
+    .geography-quick-facts {
+        grid-column: 2;
+        grid-row: 3;
+        height: 180px;
+    }
+
+    .geography-quick-facts h3 {
+        height: 38px;
+        min-height: 38px;
+    }
+
+    .geography-fact {
+        height: 32px;
+        min-height: 32px;
+    }
+
+    .geography-lower-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .geography-quote {
+        grid-column: 1 / -1;
+    }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 650px) {
+
+    .geography-hero {
+        min-height: 250px;
+        background-position: center;
+    }
+
+    .geography-hero::before {
+        background: rgba(5, 19, 30, 0.55);
+    }
+
+    .geography-hero-content {
+        padding: 35px 7%;
+    }
+
+    .geography-hero h1 {
+        font-size: 43px;
+    }
+
+    .geography-hero p {
+        font-size: 16px;
+    }
+
+    .geography-breadcrumb {
+        padding: 9px 16px;
+    }
+
+    .geography-content {
+        padding: 12px 14px 35px;
+    }
+
+    .geography-main-grid {
+        grid-template-columns: 1fr;
+        grid-auto-rows: auto;
+        gap: 13px;
+    }
+
+    .geography-topic-card {
+        height: 190px;
+    }
+
+    .geography-topic-content {
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        gap: 10px;
+    }
+
+    .geography-topic-icon {
+        width: 48px;
+        height: 48px;
+    }
+
+    .geography-topic-icon i {
+        font-size: 22px;
+    }
+
+    .geography-topic-text h3 {
+        font-size: 16px;
+    }
+
+    .geography-topic-text p {
+        font-size: 11px;
+    }
+
+    .geography-explore-button {
+        width: 36px;
+        min-width: 36px;
+        height: 36px;
+        padding: 0;
+        font-size: 0;
+    }
+
+    .geography-explore-button i {
+        font-size: 14px;
+    }
+
+    .geography-quick-facts {
+        grid-column: 1;
+        grid-row: auto;
+        height: auto;
+    }
+
+    .geography-quick-facts h3 {
+        height: auto;
+        min-height: 42px;
+    }
+
+    .geography-fact {
+        height: auto;
+        min-height: 38px;
+    }
+
+    .geography-lower-grid {
+        grid-template-columns: 1fr;
+        gap: 13px;
+        margin-top: 14px;
+    }
+
+    .geography-quote {
+        grid-column: 1;
+    }
+
+    .geography-region-image {
+        min-height: 220px;
+        padding: 18px;
+    }
+
+    .geography-region-description {
+        width: 75%;
+    }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+    .geography-hero h1 {
+        font-size: 36px;
+    }
+
+    .geography-topic-card {
+        height: 170px;
+    }
+
+    .geography-topic-content {
+        gap: 7px;
+    }
+
+    .geography-topic-icon {
+        width: 42px;
+        height: 42px;
+    }
+
+    .geography-topic-icon i {
+        font-size: 19px;
+    }
+
+    .geography-topic-text h3 {
+        font-size: 13px;
+    }
+
+    .geography-topic-text p {
+        font-size: 9px;
+    }
+
+    .geography-region-description {
+        width: 85%;
+    }
+
+    .geography-region-categories span {
+        font-size: 9px;
+    }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .geography-topic-card,
+    .geography-topic-card img,
+    .geography-topic-card::after,
+    .geography-topic-icon,
+    .geography-topic-text h3,
+    .geography-explore-button,
+    .geography-map-button {
+        transition: none;
+    }
+}
