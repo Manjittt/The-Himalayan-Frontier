@@ -5,121 +5,129 @@ import "./Footer.css";
 const Footer = () => {
   return (
     <footer className="site-footer">
-
       <div className="footer-container">
 
-        {/* BRAND */}
-
+        {/* BRAND SECTION */}
         <div className="footer-brand">
 
-          <span className="footer-eyebrow">
-            INDIA–TIBET FRONTIER
-          </span>
+          <div className="footer-brand-top">
 
-          <h2>
-            THE HIMALAYAN
-            <span> FRONTIER.</span>
-          </h2>
+            <svg
+              className="footer-mountain"
+              viewBox="0 0 190 75"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M5 65 L48 34 L67 42 L105 7 L124 28 L137 24 L185 65"
+                stroke="#87939a"
+                strokeWidth="3"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              />
+              <path
+                d="M91 20 L105 7 L116 20"
+                stroke="#aab2b6"
+                strokeWidth="2"
+                strokeLinecap="round"
+              />
+            </svg>
 
-          <p>
-            A digital knowledge repository documenting the
-            history, geography, people, culture and heritage
-            of India's Himalayan frontier.
+            <p className="footer-quote">
+              "The mountains stand silent,
+              <br />
+              but they remember everything."
+            </p>
+
+          </div>
+
+          <p className="footer-copyright">
+            © {new Date().getFullYear()} Himalayan Frontier.
+            All Rights Reserved.
           </p>
-
-          <div className="footer-brand-line"></div>
-
-          <span className="footer-brand-note">
-            DOCUMENTING THE FRONTIER · PRESERVING HISTORY
-          </span>
 
         </div>
 
 
         {/* EXPLORE */}
-
         <div className="footer-column">
           <h4>EXPLORE</h4>
 
-          <Link to="/">Home</Link>
+          <Link to="/history">History</Link>
+          <Link to="/expeditions">Expeditions</Link>
+          <Link to="/geography">Geography</Link>
           <Link to="/regions">Himalayan Regions</Link>
-          <Link to="/categories">Categories</Link>
-          <Link to="/gallery">Photo & Video Gallery</Link>
         </div>
 
 
-        {/* KNOWLEDGE */}
-
+        {/* DISCOVER */}
         <div className="footer-column">
-          <h4>KNOWLEDGE</h4>
+          <h4>DISCOVER</h4>
 
-          <Link to="/history">History</Link>
-          <Link to="/geography">Geography</Link>
           <Link to="/people-culture">People & Culture</Link>
+          <Link to="/stories">Stories</Link>
+          <Link to="/current-affairs">Current Affairs</Link>
+        </div>
+
+
+        {/* RESOURCES */}
+        <div className="footer-column">
+          <h4>RESOURCES</h4>
+
+          <Link to="/records">Maps & Documents</Link>
+          <Link to="/records">Research & References</Link>
           <Link to="/records">Historical Records</Link>
         </div>
 
 
-        {/* REPOSITORY */}
+        {/* CONNECT */}
+        <div className="footer-column footer-connect">
+          <h4>CONNECT</h4>
 
-        <div className="footer-column">
-          <h4>REPOSITORY</h4>
+          <div className="footer-socials">
 
-          <Link to="/stories">Frontier Stories</Link>
-          <Link to="/expeditions">Expeditions</Link>
-          <Link to="/current-affairs">Current Affairs</Link>
-          <Link to="/about">About Us</Link>
-        </div>
+            <a href="#" aria-label="Facebook">
+              <i className="bi bi-facebook"></i>
+            </a>
 
-      </div>
+            <a href="#" aria-label="Instagram">
+              <i className="bi bi-instagram"></i>
+            </a>
 
+            <a href="#" aria-label="YouTube">
+              <i className="bi bi-youtube"></i>
+            </a>
 
-      {/* REPOSITORY INFORMATION */}
+            <a href="#" aria-label="X">
+              <i className="bi bi-twitter-x"></i>
+            </a>
 
-      <div className="footer-information">
+            <a href="mailto:contact@example.com" aria-label="Email">
+              <i className="bi bi-envelope"></i>
+            </a>
 
-        <div className="footer-info-item">
-          <span className="footer-info-number">05</span>
-          <div>
-            <strong>FRONTIER SECTORS</strong>
-            <p>Western to Far Eastern Himalayas</p>
           </div>
         </div>
 
-        <div className="footer-info-item">
-          <span className="footer-info-number">01</span>
-          <div>
-            <strong>DIGITAL REPOSITORY</strong>
-            <p>History, geography and heritage</p>
-          </div>
-        </div>
 
-        <div className="footer-info-item">
-          <span className="footer-info-number">∞</span>
-          <div>
-            <strong>KNOWLEDGE PRESERVED</strong>
-            <p>For learning and research</p>
+        {/* ABOUT */}
+        <div className="footer-column footer-about">
+          <h4>ABOUT</h4>
+
+          <Link to="/about">About This Project</Link>
+          <Link to="/about">Contributor</Link>
+          <Link to="/about">Contact</Link>
+
+          <div className="footer-legal">
+            <Link to="/privacy-policy">Privacy Policy</Link>
+            <span>|</span>
+            <Link to="/terms">Terms of Use</Link>
+            <span>|</span>
+            <Link to="/disclaimer">Disclaimer</Link>
           </div>
         </div>
 
       </div>
-
-
-      {/* COPYRIGHT */}
-
-      <div className="footer-bottom">
-
-        <p>
-          © {new Date().getFullYear()} The Himalayan Frontier.
-          All rights reserved.
-        </p>
-
-        <span>
-          AN OPEN DIGITAL KNOWLEDGE REPOSITORY
-        </span>
-
-      </div>
-
     </footer>
   );
 };
